@@ -1,0 +1,3 @@
+Welcome to the [ChatAIGPT.NET](https://chataigpt.net/) wiki!
+
+ChatAIGPT.net is a powerful online tool that utilizes artificial intelligence to generate human-like text based on the input it receives. Developed by OpenAI, ChatAIGPT.net is part of the larger GPT (Generative Pretrained Transformer) models that are trained on a diverse range of internet text. This innovative platform is designed to assist users in generating content, rewriting articles to avoid plagiarism, and more. With ChatAIGPT.net, users can easily create engaging and original content for various purposes. Give it a try today and experience the power of AI in content generation! [Chat GPT Free ](https://chataigpt.net/) unlimited here !!!
